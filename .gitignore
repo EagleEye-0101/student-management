@@ -1,0 +1,8 @@
+# Dependencies are installed with "npm install" and should not be submitted.
+node_modules/
+
+# Logs and local files
+*.log
+.env
+.DS_Store
+Thumbs.db
